@@ -1,13 +1,27 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+Our final project will create a pet monitoring system, and will allow us to combine many of the concepts we've learned as part of ECEN 5713. The pet monitoring system will let pet owners ensure their pets are comfortable and cared for while they aren't home. The system will connect a moisture sensor and pressure sensor to a Raspberry Pi (configured with Buildroot), which will provide data about the amount of water and food available for the pet. In this proof of concept, we will also use LEDS (controlled via GPIO) to indicate the actions that the system is taking, such as dispensing more water for the pet. Time permitting we also aim to use NodeJS to host a simple website letting the pet owner interact with the system.
+ 
+## Goals
+* Use buildroot to configure necessary modules for Raspberry Pi operation
+* Connect pressure sensor & gather real-time readings
+* Connect moisture sensor & gather real-time readings
+* Connect LEDs via GPIO
+* User-space software
+** Master program to gather sensor information and perform actions based upon the data
+** Host a simple website to allow user to interact with the system.
+
+## Project Motivation
+* Learn how to use buildroot to setup an embedded system for the Raspberry Pi
+* Create an automated, IoT like, system which combines hardware and software 
+
+## Block Diagram
+**TODO - block diagram including all hardware components and interactions.**
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+We will utilize Buildroot as the build system for this project.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B and Madeleine will use a Rasp Pi 4, that we've sourced ourselves.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
@@ -37,4 +51,4 @@ TBD: Fill in this section for group projects, delete it for individual projects
 TBD: list members. List high level role in the project for each member
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+The schedule page can be found at [**TODO - insert link to schedule here**]
