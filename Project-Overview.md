@@ -7,8 +7,8 @@ Our final project will create a pet monitoring system, and will allow us to comb
 * Connect moisture sensor & gather real-time readings
 * Connect LEDs via GPIO
 * User-space software
-** Master program to gather sensor information and perform actions based upon the data
-** Host a simple website to allow user to interact with the system.
+  * Master program to gather sensor information and perform actions based upon the data
+  * Host a simple website to allow user to interact with the system.
 
 ## Project Motivation
 * Learn how to use buildroot to setup an embedded system for the Raspberry Pi
@@ -24,31 +24,33 @@ We will utilize Buildroot as the build system for this project.
 We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B and Madeleine will use a Rasp Pi 4, that we've sourced ourselves.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+**TODO - I don't think we have plans for open source projects??**
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* Using Buildroot to customize and build kernel images (Assignments 4 and later)
+* Systems programming concepts (Assignments 3 and later)
 
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+The idea of the pet monitoring system is leveraged from the final project that Katie and Madeleine worked on for ECEN 5783 - Embedded Interface Design. To adapt this project for ECEN 5713 we will create our own kernel image for the Raspberry Pi instead of using the default Raspbian OS. We also plan to modify our master program code to work with the resources available to us as a part of ECEN 5713 (need to remove camera support, interactions with AWS, etc.). The master program will now focus more on gathering real-time sensor data and reacting to that data.
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+*Buildroot Repository will be hosted at [Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-kbiggs/wiki/Project-Overview)
+*Pet Monitoring System application code will be hosted at [**TOOD - use Madeleine's repo??**]
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-# Team project members:
-TBD: list members. List high level role in the project for each member
+* Katie Biggs - kabi1715@colorado.edu
+  * Rasp Pi 3B bringup
+  * Pressure sensor development
+  * GPIO development
+  * Pet Monitoring System application code development
+* Madeleine Monfort
+  * Rasp Pi 4 bringup
+  * Moisture sensor development
+  * Pet Monitoring System application code development
+  * NodeJS development
 
 # Schedule Page
 The schedule page can be found at [**TODO - insert link to schedule here**]
