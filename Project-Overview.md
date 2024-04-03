@@ -46,8 +46,8 @@ The idea of the pet monitoring system is leveraged from the final project that K
   * Pressure sensor development
   * GPIO development
   * Pet Monitoring System application code development
-* Madeleine Monfort
-  * Rasp Pi 4 bringup
+* Madeleine Monfort - mamo6538@colorado.edu
+  * Rasp Pi 4B bringup
   * Moisture sensor development
   * Pet Monitoring System application code development
   * NodeJS development
