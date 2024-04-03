@@ -37,8 +37,8 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 The idea of the pet monitoring system is leveraged from the final project that Katie and Madeleine worked on for ECEN 5783 - Embedded Interface Design. To adapt this project for ECEN 5713 we will create our own kernel image for the Raspberry Pi instead of using the default Raspbian OS. We also plan to modify our master program code to work with the resources available to us as a part of ECEN 5713 (need to remove camera support, interactions with AWS, etc.). The master program will now focus more on gathering real-time sensor data and reacting to that data.
 
 # Source Code Organization
-*Buildroot Repository will be hosted at [Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-kbiggs/wiki/Project-Overview)
-*Pet Monitoring System application code will be hosted at [**TOOD - use Madeleine's repo??**]
+* Buildroot Repository will be hosted at [Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-kbiggs/wiki/Project-Overview)
+* Pet Monitoring System application code will be hosted at [**TOOD - use Madeleine's repo??**]
 
 # Group Overview
 * Katie Biggs - kabi1715@colorado.edu
