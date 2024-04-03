@@ -53,4 +53,4 @@ The idea of the pet monitoring system is leveraged from the final project that K
   * NodeJS development
 
 # Schedule Page
-The schedule page can be found at [**TODO - insert link to schedule here**]
+The schedule page can be found at [Schedule](https://github.com/users/kbiggs/projects/1/views/1?groupedBy%5BcolumnId%5D=87406173)
