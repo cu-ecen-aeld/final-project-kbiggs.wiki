@@ -12,7 +12,7 @@ Our final project will create a pet monitoring system, and will allow us to comb
 
 ## Project Motivation
 * Learn how to use buildroot to setup an embedded system for the Raspberry Pi
-* Create an automated, IoT like, system which combines hardware and software 
+* Create an automated IoT-like system which combines hardware and software 
 
 ## Block Diagram
 **TODO - block diagram including all hardware components and interactions.**
@@ -21,10 +21,10 @@ Our final project will create a pet monitoring system, and will allow us to comb
 We will utilize Buildroot as the build system for this project.
 
 # Hardware Platform
-We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B and Madeleine will use a Rasp Pi 4, that we've sourced ourselves.
+We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B and Madeleine will use a Rasp Pi 4B, that we've sourced ourselves.
 
 # Open Source Projects Used
-**TODO - I don't think we have plans for open source projects??**
+**TODO - I don't think we have plans for open source projects?? -- possibly the nodejs thing for buildroot, and the drivers for our sensors**
 
 # Previously Discussed Content
 * Using Buildroot to customize and build kernel images (Assignments 4 and later)
@@ -38,7 +38,7 @@ The idea of the pet monitoring system is leveraged from the final project that K
 
 # Source Code Organization
 * Buildroot Repository will be hosted at [Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-kbiggs/wiki/Project-Overview)
-* Pet Monitoring System application code will be hosted at [**TOOD - use Madeleine's repo??**]
+* Pet Monitoring System application code will be hosted at [Monitor Repo](https://github.com/cu-ecen-aeld/final-project-mamo6538)
 
 # Group Overview
 * Katie Biggs - kabi1715@colorado.edu
