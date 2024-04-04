@@ -28,6 +28,9 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
 * To work with the pressure sensor, we will utilize the following references and tutorials for working with force sensitive resistors
   * [FSR Tutorial](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview)
   * [FSR for RPi](https://core-electronics.com.au/guides/force-sensitive-pads-raspberry-pi/)
+* The following Python libraries will be utilized
+  * https://pypi.org/project/RPi.GPIO/
+  * https://gpiozero.readthedocs.io/en/latest/
 
 # Previously Discussed Content
 * Using Buildroot to customize and build kernel images (Assignments 4 and later)
