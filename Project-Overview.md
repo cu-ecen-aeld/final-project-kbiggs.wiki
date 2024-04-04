@@ -1,5 +1,5 @@
 # Overview
-Our final project will create a pet monitoring system, and will allow us to combine many of the concepts we've learned as part of ECEN 5713. The pet monitoring system will let pet owners ensure their pets are comfortable and cared for while they aren't home. The system will connect a moisture sensor and pressure sensor to a Raspberry Pi (configured with Buildroot), which will provide data about the amount of water and food available for the pet. In this proof of concept, we will also use LEDS (controlled via GPIO) to indicate the actions that the system is taking, such as dispensing more water for the pet. Time permitting we also aim to use NodeJS to host a simple website letting the pet owner interact with the system.
+Our final project will create a pet monitoring system, and will allow us to combine many of the concepts we've learned as a part of ECEN 5713. The pet monitoring system will let pet owners ensure their pets are comfortable and cared for while they aren't home. The system will connect a moisture sensor and pressure sensor to a Raspberry Pi (configured with Buildroot), which will provide data about the amount of water and food available for the pet. In this proof of concept, we will also use LEDS (controlled via GPIO) to indicate the actions that the system is taking, such as dispensing more water for the pet. Time permitting we also aim to use NodeJS to host a simple website letting the pet owner interact with the system via a GUI.
  
 ## Goals
 * Use buildroot to configure necessary modules for Raspberry Pi operation
@@ -24,14 +24,18 @@ We will utilize Buildroot as the build system for this project.
 We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B and Madeleine will use a Rasp Pi 4B, that we've sourced ourselves.
 
 # Open Source Projects Used
-**TODO - I don't think we have plans for open source projects?? -- possibly the nodejs thing for buildroot, and the drivers for our sensors**
+**TODO - possibly the nodejs thing for buildroot, and the drivers for our sensors**
+* To work with the pressure sensor, we will utilize the following references and tutorials for working with force sensitive resistors
+  * [FSR Tutorial](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview)
+  * [FSR for RPi](https://core-electronics.com.au/guides/force-sensitive-pads-raspberry-pi/)
 
 # Previously Discussed Content
 * Using Buildroot to customize and build kernel images (Assignments 4 and later)
 * Systems programming concepts (Assignments 3 and later)
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* Loading a kernel image for a hardware device instead of emulated device
+* Interface with hardware via SPI, ADC, GPIO
 
 # Shared Material
 The idea of the pet monitoring system is leveraged from the final project that Katie and Madeleine worked on for ECEN 5783 - Embedded Interface Design. To adapt this project for ECEN 5713 we will create our own kernel image for the Raspberry Pi instead of using the default Raspbian OS. We also plan to modify our master program code to work with the resources available to us as a part of ECEN 5713 (need to remove camera support, interactions with AWS, etc.). The master program will now focus more on gathering real-time sensor data and reacting to that data.
