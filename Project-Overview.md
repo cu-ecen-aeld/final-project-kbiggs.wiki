@@ -15,7 +15,7 @@ Our final project will create a pet monitoring system, and will allow us to comb
 * Create an automated IoT-like system which combines hardware and software 
 
 ## Block Diagram
-**TODO - block diagram including all hardware components and interactions.**
+![Block Diagram](https://drive.google.com/file/d/1wY8FvkvFEZedlTOXnMbDKX4iBeVqDjCL/view?usp=sharing)
 
 # Target Build System
 We will utilize Buildroot as the build system for this project.
