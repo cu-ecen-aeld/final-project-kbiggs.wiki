@@ -30,6 +30,10 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
 * The following Python libraries will be utilized
   * https://pypi.org/project/RPi.GPIO/
   * https://gpiozero.readthedocs.io/en/latest/
+* To work with the temperature/humidity sensor
+  * https://howtomechatronics.com/tutorials/arduino/dht11-dht22-sensors-temperature-and-humidity-tutorial-using-arduino/
+* To work with nodejs
+  * https://tewarid.github.io/2014/07/23/node.js-on-raspberry-pi-with-buildroot.html
 
 # Previously Discussed Content
 * Using Buildroot to customize and build kernel images (Assignments 4 and later)
