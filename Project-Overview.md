@@ -35,6 +35,7 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
   * https://www.arduino.cc/reference/en/libraries/dht-sensor-library/
 * To work with nodejs
   * [Buildroot Nodejs Tutorial](https://tewarid.github.io/2014/07/23/node.js-on-raspberry-pi-with-buildroot.html)
+  * [alternative of Python Requests](https://lists.buildroot.org/pipermail/buildroot/2022-November/654970.html)
 
 # Previously Discussed Content
 * Using Buildroot to customize and build kernel images (Assignments 4 and later)
