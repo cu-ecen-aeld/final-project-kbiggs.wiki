@@ -24,7 +24,6 @@ We will utilize Buildroot as the build system for this project.
 We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B and Madeleine will use a Rasp Pi 4B, that we've sourced ourselves.
 
 # Open Source Projects Used
-**TODO - possibly the nodejs thing for buildroot, and the drivers for our sensors**
 * To work with the pressure sensor, we will utilize the following references and tutorials for working with force sensitive resistors
   * [FSR Tutorial](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview)
   * [FSR for RPi](https://core-electronics.com.au/guides/force-sensitive-pads-raspberry-pi/)
