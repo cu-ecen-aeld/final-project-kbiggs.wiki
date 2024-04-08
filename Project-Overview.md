@@ -15,7 +15,7 @@ Our final project will create a pet monitoring system, and will allow us to comb
 * Create an automated IoT-like system which combines hardware and software 
 
 ## Block Diagram
-![Block Diagram](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G10FylUbUafCWlBOFL1PT_c7QhArb8epRi)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-kbiggs/blob/main/EID_finalproj.jpg)
 
 # Target Build System
 We will utilize Buildroot as the build system for this project.
