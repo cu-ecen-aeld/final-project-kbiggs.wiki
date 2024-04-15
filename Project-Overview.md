@@ -26,7 +26,8 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
 # Open Source Projects Used
 * To work with the pressure sensor, we will utilize the following references and tutorials for working with force sensitive resistors
   * [FSR Tutorial](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview)
-  * [FSR for RPi](https://core-electronics.com.au/guides/force-sensitive-pads-raspberry-pi/)
+  * [MCP3008 Tutorial](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008)
+  * [MCP3008 Example Project](https://eal-itt.gitlab.io/discover-iot/rpi/adc)
 * The following Python libraries will be utilized
   * https://pypi.org/project/RPi.GPIO/
   * https://gpiozero.readthedocs.io/en/latest/
