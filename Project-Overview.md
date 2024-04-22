@@ -31,12 +31,12 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
 * The following Python libraries will be utilized
   * https://pypi.org/project/RPi.GPIO/
   * https://gpiozero.readthedocs.io/en/latest/
-* To work with the temperature/humidity sensor
-  * [DHT22 Tutorial](https://howtomechatronics.com/tutorials/arduino/dht11-dht22-sensors-temperature-and-humidity-tutorial-using-arduino/)
-  * https://www.arduino.cc/reference/en/libraries/dht-sensor-library/
-* To work with nodejs
+* To work with the temperature/humidity sensor (AHT20)
+  * [AHT20 Datasheet](https://files.seeedstudio.com/wiki/Grove-AHT20_I2C_Industrial_Grade_Temperature_and_Humidity_Sensor/AHT20-datasheet-2020-4-16.pdf)
+  * Used[Adafruit Code](https://learn.adafruit.com/adafruit-aht20/python-circuitpython) as a template in addition to the i2c wiki pages
+* To host a local website
   * [Buildroot Nodejs Tutorial](https://tewarid.github.io/2014/07/23/node.js-on-raspberry-pi-with-buildroot.html)
-  * [alternative of Python Requests](https://lists.buildroot.org/pipermail/buildroot/2022-November/654970.html)
+  * [alternative of Python Tornado](https://lists.buildroot.org/pipermail/buildroot/2022-November/654990.html)
 
 # Previously Discussed Content
 * Using Buildroot to customize and build kernel images (Assignments 4 and later)
