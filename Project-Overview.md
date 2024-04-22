@@ -1,5 +1,5 @@
 # Overview
-Our final project will create a pet monitoring system, and will allow us to combine many of the concepts we've learned as a part of ECEN 5713. The pet monitoring system will let pet owners ensure their pets are comfortable and cared for while they aren't home. The system will connect a moisture sensor and pressure sensor to a Raspberry Pi (configured with Buildroot), which will provide data about the amount of water and food available for the pet. In this proof of concept, we will also use LEDS (controlled via GPIO) to indicate the actions that the system is taking, such as dispensing more water for the pet. Time permitting we also aim to use NodeJS to host a simple website letting the pet owner interact with the system via a GUI.
+Our final project will create a pet monitoring system, and will allow us to combine many of the concepts we've learned as a part of ECEN 5713. The pet monitoring system will let pet owners ensure their pets are comfortable and cared for while they aren't home. The system will connect a moisture sensor and pressure sensor to a Raspberry Pi (configured with Buildroot), which will provide data about the amount of water and food available for the pet. In this proof of concept, we will also use LEDS (controlled via GPIO) to indicate the actions that the system is taking, such as dispensing more water for the pet. Time permitting we also aim to use python tornado and NGINX to host a simple website letting the pet owner interact with the system via a GUI.
  
 ## Goals
 * Use buildroot to configure necessary modules for Raspberry Pi operation
@@ -44,14 +44,13 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
 
 # New Content
 * Loading a kernel image for a hardware device instead of emulated device
-* Interface with hardware via SPI, ADC, GPIO
+* Interface with hardware via SPI, ADC, GPIO, I2C
 
 # Shared Material
 The idea of the pet monitoring system is leveraged from the final project that Katie and Madeleine worked on for ECEN 5783 - Embedded Interface Design. To adapt this project for ECEN 5713 we will create our own kernel image for the Raspberry Pi instead of using the default Raspbian OS. We also plan to modify our master program code to work with the resources available to us as a part of ECEN 5713 (need to remove camera support, interactions with AWS, etc.). The master program will now focus more on gathering real-time sensor data and reacting to that data.
 
 # Source Code Organization
-* Buildroot Repository for RPi 3B will be hosted at [RPi 3 Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-kbiggs)
-* Buildroot Repository for RPi 4 will be hosted at [RPi 4 Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-mamo6538)
+* Buildroot Repository for RPi 3B and the RPi4B will be hosted at [RPi Buildroot Repo](https://github.com/cu-ecen-aeld/final-project-kbiggs)
 * Pet Monitoring System application code will be hosted at [Monitor Repo](https://github.com/cu-ecen-aeld/final-project-mamo6538)
 
 # Group Overview
@@ -64,7 +63,7 @@ The idea of the pet monitoring system is leveraged from the final project that K
   * Rasp Pi 4B bringup
   * Moisture sensor development
   * Pet Monitoring System application code development
-  * NodeJS development
+  * python tornado and NGINX development
 
 # Schedule Page
 The schedule page can be found at [Schedule](https://github.com/users/kbiggs/projects/1/views/1?groupedBy%5BcolumnId%5D=87406173)
