@@ -44,6 +44,9 @@ We plan to use Raspberry Pi boards for the project. Katie will use a Rasp Pi 3B 
 # New Content
 * Loading a kernel image for a hardware device instead of emulated device
 * Interface with hardware via SPI, ADC, GPIO, I2C
+* Configure python packages in buildroot
+* Set up Wi-Fi to enable SSH and webpage connections
+* Utilize nginx and python tornado to host a simple HTML page
 
 # Shared Material
 The idea of the pet monitoring system is leveraged from the final project that Katie and Madeleine worked on for ECEN 5783 - Embedded Interface Design. To adapt this project for ECEN 5713 we will create our own kernel image for the Raspberry Pi instead of using the default Raspbian OS. We also plan to modify our master program code to work with the resources available to us as a part of ECEN 5713 (need to remove camera support, interactions with AWS, etc.). The master program will now focus more on gathering real-time sensor data and reacting to that data.
@@ -66,3 +69,7 @@ The idea of the pet monitoring system is leveraged from the final project that K
 
 # Schedule Page
 The schedule page can be found at [Schedule](https://github.com/users/kbiggs/projects/1/views/1?groupedBy%5BcolumnId%5D=87406173)
+
+# Student Video Demos
+* Katie's Final Demo Video [Page]()
+* Madeleine's Final Demo Video [Page]()
