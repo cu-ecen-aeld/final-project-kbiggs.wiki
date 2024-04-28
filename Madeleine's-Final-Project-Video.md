@@ -9,9 +9,10 @@ The video demonstrates:
 * Show NGINX working with custom html page
 * Setup of tornado server
 * Connect html page to backend tornado server
-* Show button press feature on HTML page
-* Show receiving data from tornado server on HTML page
+* Show button press feature on HTML page and how server receives them
+* Show sending data from tornado server on HTML page (refresh)
 * Show Settings tab on HTML page and how it sends data to server
+* Show how alerts turn values red if they are below acceptable levels
 
 ## Challenges
 My most difficult challenges when implementing this project were:
