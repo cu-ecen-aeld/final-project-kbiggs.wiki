@@ -71,5 +71,5 @@ The idea of the pet monitoring system is leveraged from the final project that K
 The schedule page can be found at [Schedule](https://github.com/users/kbiggs/projects/1/views/1?groupedBy%5BcolumnId%5D=87406173)
 
 # Student Video Demos
-* Katie's Final Demo Video [Page]()
-* Madeleine's Final Demo Video [Page]()
+* Katie's Final Demo Video [Page](https://github.com/cu-ecen-aeld/final-project-kbiggs/wiki/Katie's-Final-Project-Video)
+* Madeleine's Final Demo Video [Page](https://github.com/cu-ecen-aeld/final-project-kbiggs/wiki/Madeleine's-Final-Project-Video)
