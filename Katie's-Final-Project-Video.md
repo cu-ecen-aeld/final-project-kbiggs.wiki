@@ -2,7 +2,7 @@
 This page provides an overview of Katie's contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See [video](https://drive.google.com/file/d/1Pu8fhD58imZXHASkV6oTTEBGuM9n03W3/view?usp=sharing)
 
 The video demonstrates:
 * Describe functionality for RPi 3 & connected components (LEDs/GPIO & pressure sensor/SPI)
