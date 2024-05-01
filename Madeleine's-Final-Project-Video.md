@@ -2,7 +2,7 @@
 This page provides an overview of Madeleine Monfort's contributions to the AESD Final Project - the Pet Monitoring System. 
 
 # Video Outline
-<TODO insert link to video>
+See [video](https://photos.app.goo.gl/NcJe5Kkdwi2DqXNX6)
 
 The video demonstrates:
 * Setup of I2C aht20 sensor
